@@ -1,0 +1,1421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akanksha Harsh | HR Process Improvement & Consulting</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0a1628;
+    --navy-mid: #122040;
+    --navy-light: #1e3360;
+    --gold: #c9a84c;
+    --gold-light: #e2c97e;
+    --gold-pale: #f5e9c8;
+    --cream: #faf7f0;
+    --white: #ffffff;
+    --text-muted: #8a9bbf;
+}
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--navy);
+    color: var(--cream);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    overflow-x: hidden;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url(https://media.licdn.com/dms/image/v2/D4D03AQEkDxKrSuzfxQ/profile-displayphoto-scale_200_200/B4DZxn7cXSJkAY-/0/1771270163882?e=1773878400&v=beta&t=1D4I5IOaSH-zQVjeSxISt6c86HbF7jfWqFxnIWPWtEQ);
+    pointer-events: none;
+    z-index: 1000;
+    opacity: 0.4;
+  }
+.hero-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;  align-items: center;
+  gap: 2.5rem;
+  width: 100%;
+  max-width: 1200px;   /* ADD THIS */
+}
+
+.hero-text {
+  max-width: 600px;
+}
+
+.hero-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 480px;
+  border-radius: 18px;
+  object-fit: cover;
+  box-shadow: 0 40px 100px rgba(0,0,0,0.7);
+  border: 1px solid rgba(201,168,76,0.25);
+  transition: transform 0.4s ease;
+  align-self: flex-start;
+}
+
+.hero-image img:hover {
+  transform: translateY(-6px);
+}
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--navy);
+    color: var(--cream);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    overflow-x: hidden;
+  }
+
+  /* ── GRAIN OVERLAY ── */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 1000;
+    opacity: 0.4;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    padding: 1.4rem 4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(to bottom, rgba(10,22,40,0.95), transparent);
+    backdrop-filter: blur(4px);
+  }
+
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    color: var(--gold);
+    text-decoration: none;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 2.5rem;
+    list-style: none;
+  }
+
+  .nav-links a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    transition: color 0.3s;
+  }
+
+  .nav-links a:hover { color: var(--gold-light); }
+
+  /* ── HERO ── */
+ #hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;   /* ADD THIS */
+  padding: 8rem 4rem 4rem;
+  position: relative;
+  overflow: hidden;
+}
+
+  .hero-bg-circle {
+    position: absolute;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(201,168,76,0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero-bg-circle.c1 { width: 700px; height: 700px; top: -200px; right: -200px; }
+  .hero-bg-circle.c2 { width: 400px; height: 400px; bottom: -100px; left: 10%; }
+
+  .hero-line {
+    width: 60px;
+    height: 1px;
+    background: var(--gold);
+    margin-bottom: 2rem;
+    animation: expandLine 1s ease forwards;
+  }
+
+  @keyframes expandLine {
+    from { width: 0; opacity: 0; }
+    to { width: 60px; opacity: 1; }
+  }
+
+  .hero-eyebrow {
+    font-size: 0.75rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.2s forwards;
+  }
+
+  .hero-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(3.5rem, 8vw, 7rem);
+    font-weight: 300;
+    line-height: 1.0;
+    letter-spacing: -0.01em;
+    color: var(--white);
+    margin-bottom: 0.5rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.4s forwards;
+  }
+
+  .hero-name em {
+    font-style: italic;
+    color: var(--gold-light);
+  }
+
+  .hero-tagline {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.1rem, 2.5vw, 1.6rem);
+    font-weight: 300;
+    font-style: italic;
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.6s forwards;
+  }
+
+  .hero-desc {
+    max-width: 520px;
+    font-size: 0.95rem;
+    line-height: 1.9;
+    color: rgba(250,247,240,0.7);
+    margin-bottom: 3rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.8s forwards;
+  }
+
+  .hero-cta {
+    display: flex;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 1s forwards;
+  }
+
+  .btn-primary {
+    padding: 0.9rem 2.2rem;
+    background: var(--gold);
+    color: var(--navy);
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+  }
+
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); }
+
+  .btn-outline {
+    padding: 0.9rem 2.2rem;
+    background: transparent;
+    color: var(--cream);
+    font-size: 0.78rem;
+    font-weight: 400;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: 1px solid rgba(201,168,76,0.4);
+    cursor: pointer;
+    transition: border-color 0.3s, color 0.3s, transform 0.2s;
+  }
+
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold-light); transform: translateY(-2px); }
+
+  .hero-scroll {
+    position: absolute;
+    bottom: 2.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    opacity: 0;
+    animation: fadeIn 1s ease 1.5s forwards;
+  }
+
+  .hero-scroll span {
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+
+  .scroll-line {
+    width: 1px;
+    height: 40px;
+    background: linear-gradient(to bottom, var(--gold), transparent);
+    animation: scrollPulse 2s ease infinite;
+  }
+
+  @keyframes scrollPulse {
+    0%, 100% { opacity: 0.3; transform: scaleY(1); }
+    50% { opacity: 1; transform: scaleY(1.1); }
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  /* ── SECTION BASE ── */
+  section {
+    padding: 7rem 4rem;
+    position: relative;
+  }
+
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 4rem;
+  }
+
+  .section-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.8rem;
+    color: var(--gold);
+    letter-spacing: 0.15em;
+  }
+
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 300;
+    color: var(--white);
+    letter-spacing: -0.01em;
+  }
+
+  .section-title em { font-style: italic; color: var(--gold-light); }
+
+  .section-divider {
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to right, rgba(201,168,76,0.3), transparent);
+  }
+
+  /* ── ABOUT ── */
+  #about {
+    background: var(--navy-mid);
+  }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: start;
+  }
+
+  .about-text p {
+    font-size: 1rem;
+    line-height: 2;
+    color: rgba(250,247,240,0.75);
+    margin-bottom: 1.5rem;
+  }
+
+  .about-text p strong {
+    color: var(--gold-light);
+    font-weight: 500;
+  }
+
+  .about-focus {
+    padding: 2rem;
+    border: 1px solid rgba(201,168,76,0.2);
+    background: rgba(201,168,76,0.04);
+    margin-top: 2rem;
+  }
+
+  .about-focus-title {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1rem;
+  }
+
+  .focus-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+
+  .focus-tag {
+    padding: 0.4rem 1rem;
+    border: 1px solid rgba(201,168,76,0.3);
+    font-size: 0.78rem;
+    color: var(--gold-pale);
+    letter-spacing: 0.05em;
+  }
+
+  .about-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+
+  .stat-card {
+    padding: 2rem;
+    background: rgba(201,168,76,0.05);
+    border-top: 2px solid var(--gold);
+    transition: background 0.3s;
+  }
+
+  .stat-card:hover { background: rgba(201,168,76,0.1); }
+
+  .stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.8rem;
+    font-weight: 300;
+    color: var(--gold);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+  }
+
+  .stat-label {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    letter-spacing: 0.08em;
+    line-height: 1.4;
+  }
+
+  /* ── DOMAIN EXPERTISE ── */
+  #expertise {
+    background: var(--navy);
+  }
+
+  .expertise-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5px;
+    background: rgba(201,168,76,0.15);
+  }
+
+  .expertise-card {
+    background: var(--navy);
+    padding: 2.5rem;
+    transition: background 0.3s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .expertise-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: var(--gold);
+    transform: scaleX(0);
+    transition: transform 0.4s ease;
+    transform-origin: left;
+  }
+
+  .expertise-card:hover { background: var(--navy-mid); }
+  .expertise-card:hover::before { transform: scaleX(1); }
+
+  .expertise-icon {
+    font-size: 1.8rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .expertise-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: var(--white);
+    margin-bottom: 0.8rem;
+  }
+
+  .expertise-desc {
+    font-size: 0.85rem;
+    line-height: 1.8;
+    color: var(--text-muted);
+  }
+
+  /* ── PROJECTS ── */
+  #projects {
+    background: var(--navy-mid);
+  }
+
+  .projects-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5px;
+    background: rgba(201,168,76,0.1);
+  }
+
+  .project-item {
+    background: var(--navy-mid);
+    padding: 2.5rem 3rem;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 2rem;
+    align-items: start;
+    cursor: pointer;
+    transition: background 0.3s;
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .project-item:hover { background: var(--navy-light); }
+
+  .project-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    color: var(--gold);
+    letter-spacing: 0.1em;
+    padding-top: 0.2rem;
+    min-width: 2.5rem;
+  }
+
+  .project-content {}
+
+  .project-meta {
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+  }
+
+  .project-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--white);
+    margin-bottom: 0.8rem;
+  }
+
+  .project-desc {
+    font-size: 0.88rem;
+    line-height: 1.9;
+    color: rgba(250,247,240,0.65);
+    max-width: 680px;
+  }
+
+  .project-tags {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+  }
+
+  .project-tag {
+    padding: 0.25rem 0.75rem;
+    border: 1px solid rgba(201,168,76,0.2);
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    color: var(--gold-pale);
+  }
+
+  .project-arrow {
+    color: var(--gold);
+    font-size: 1.2rem;
+    padding-top: 0.2rem;
+    transition: transform 0.3s;
+  }
+
+  .project-item:hover .project-arrow { transform: translate(4px, -4px); }
+
+  /* ── SKILLS ── */
+  #skills {
+    background: var(--navy);
+  }
+
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+  }
+
+  .skill-group {}
+
+  .skill-group-title {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.2rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid rgba(201,168,76,0.2);
+  }
+
+  .skill-item {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 0.8rem;
+    font-size: 0.85rem;
+    color: rgba(250,247,240,0.75);
+  }
+
+  .skill-dot {
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: var(--gold);
+    flex-shrink: 0;
+  }
+
+  /* ── EXPERIENCE / TIMELINE ── */
+  #experience {
+    background: var(--navy-mid);
+  }
+
+  .timeline {
+    position: relative;
+    padding-left: 3rem;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.5rem;
+    bottom: 0;
+    width: 1px;
+    background: linear-gradient(to bottom, var(--gold), rgba(201,168,76,0.1));
+  }
+
+  .timeline-item {
+    position: relative;
+    margin-bottom: 3.5rem;
+  }
+
+  .timeline-dot {
+    position: absolute;
+    left: -3.3rem;
+    top: 0.4rem;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--gold);
+    border: 2px solid var(--navy-mid);
+    box-shadow: 0 0 0 3px rgba(201,168,76,0.2);
+  }
+
+  .timeline-period {
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.4rem;
+  }
+
+  .timeline-role {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: var(--white);
+    margin-bottom: 0.2rem;
+  }
+
+  .timeline-org {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-bottom: 1rem;
+    font-style: italic;
+  }
+
+  .timeline-bullets {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .timeline-bullets li {
+    display: flex;
+    gap: 0.8rem;
+    font-size: 0.87rem;
+    line-height: 1.75;
+    color: rgba(250,247,240,0.65);
+  }
+
+  .timeline-bullets li::before {
+    content: '—';
+    color: var(--gold);
+    flex-shrink: 0;
+    margin-top: 0.05rem;
+  }
+
+  /* ── EDUCATION ── */
+  #education {
+    background: var(--navy);
+  }
+
+  .edu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5px;
+    background: rgba(201,168,76,0.1);
+  }
+
+  .edu-card {
+    background: var(--navy);
+    padding: 2.5rem;
+    transition: background 0.3s;
+  }
+
+  .edu-card:hover { background: var(--navy-mid); }
+
+  .edu-year {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.2rem;
+    font-weight: 300;
+    color: var(--gold);
+    line-height: 1;
+    margin-bottom: 0.8rem;
+  }
+
+  .edu-degree {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    color: var(--white);
+    margin-bottom: 0.3rem;
+  }
+
+  .edu-school {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    font-style: italic;
+    margin-bottom: 0.8rem;
+  }
+
+  .edu-note {
+    font-size: 0.78rem;
+    color: rgba(201,168,76,0.7);
+    padding: 0.4rem 0.8rem;
+    border-left: 2px solid var(--gold);
+  }
+
+  /* ── CERTIFICATIONS ── */
+  .cert-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 4rem;
+  }
+
+  .cert-card {
+    padding: 1.5rem;
+    border: 1px solid rgba(201,168,76,0.15);
+    background: rgba(201,168,76,0.03);
+  }
+
+  .cert-title {
+    font-size: 0.9rem;
+    color: var(--white);
+    margin-bottom: 0.4rem;
+    font-weight: 400;
+  }
+
+  .cert-issuer {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+  }
+
+  /* ── RESUME ── */
+  #resume {
+    background: var(--navy-mid);
+    text-align: center;
+  }
+
+  .resume-inner {
+    max-width: 640px;
+    margin: 0 auto;
+  }
+
+  .resume-inner p {
+    font-size: 1rem;
+    line-height: 1.9;
+    color: rgba(250,247,240,0.65);
+    margin-bottom: 3rem;
+  }
+
+  /* ── CONTACT ── */
+  #contact {
+    background: var(--navy);
+  }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+  }
+
+  .contact-info {}
+
+  .contact-info p {
+    font-size: 0.92rem;
+    line-height: 1.9;
+    color: rgba(250,247,240,0.65);
+    margin-bottom: 2.5rem;
+  }
+
+  .contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .contact-row {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .contact-label {
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold);
+    min-width: 5rem;
+  }
+
+  .contact-value {
+    font-size: 0.88rem;
+    color: rgba(250,247,240,0.8);
+    text-decoration: none;
+  }
+
+  .contact-value:hover { color: var(--gold-light); }
+
+  .contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .form-group label {
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+
+  .form-group input,
+  .form-group textarea {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(201,168,76,0.2);
+    padding: 0.9rem 1.2rem;
+    color: var(--cream);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.3s;
+    resize: none;
+  }
+
+  .form-group input:focus,
+  .form-group textarea:focus { border-color: var(--gold); }
+
+  .form-group textarea { height: 130px; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--navy);
+    border-top: 1px solid rgba(201,168,76,0.1);
+    padding: 2rem 4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  footer p {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    letter-spacing: 0.05em;
+  }
+
+  .footer-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    color: var(--gold);
+    letter-spacing: 0.15em;
+  }
+
+  /* ── SCROLL REVEAL ── */
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+.hero-content {
+  grid-template-columns: 1fr;
+  text-align: center;
+}
+
+.hero-image {
+  margin-top: 2rem;
+}
+    nav { padding: 1.2rem 1.5rem; }
+    .nav-links { display: none; }
+    section { padding: 5rem 1.5rem; }
+    #hero { padding: 7rem 1.5rem 4rem; }
+    .about-grid { grid-template-columns: 1fr; gap: 3rem; }
+    .expertise-grid { grid-template-columns: 1fr; }
+    .projects-list .project-item { grid-template-columns: auto 1fr; }
+    .project-arrow { display: none; }
+    .skills-grid { grid-template-columns: repeat(2, 1fr); }
+    .edu-grid { grid-template-columns: 1fr; }
+    .cert-grid { grid-template-columns: 1fr; }
+    .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
+    footer { flex-direction: column; gap: 1rem; text-align: center; }
+    .about-stats { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#hero" class="nav-logo">A · H</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#expertise">Expertise</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-circle c1"></div>
+  <div class="hero-bg-circle c2"></div>
+  <div class="hero-content">
+  <div class="hero-text">
+    <div class="hero-line"></div>
+    <p class="hero-eyebrow">HR Process Improvement & Consulting</p>
+    <h1 class="hero-name">Akanksha<br><em>Harsh</em></h1>
+    <p class="hero-tagline">People · Process · Performance</p>
+    <p class="hero-desc">
+      MBA Candidate at IIM Sirmaur, specializing in HR Process Improvement and Organizational Consulting. 
+      I bridge the gap between people strategy and operational excellence — transforming complex workflows 
+      into measurable, human-centered outcomes.
+    </p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn-primary">View My Work</a>
+      <a href="#contact" class="btn-outline">Get In Touch</a>
+    </div>
+  </div>
+
+  <div class="hero-image">
+    <img src="https://i.ibb.co/HpPC08kx/photo-jpg.jpg" alt="Akanksha Harsh Professional Headshot">
+  </div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-header reveal">
+    <span class="section-num">01</span>
+    <h2 class="section-title">About <em>Me</em></h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p>
+        I am an MBA candidate at <strong>IIM Sirmaur</strong>, pursuing a dual specialization in 
+        <strong>Marketing and Finance</strong>, with a deep passion for HR process improvement and 
+        organizational consulting. My academic journey has equipped me to sit at the intersection of 
+        people strategy, operational design, and data-driven decision-making.
+      </p>
+      <p>
+        With hands-on experience at <strong>Kokilaben Dhirubhai Ambani Hospital</strong>, where I 
+        redesigned financial workflows and reduced process turnaround time by 66%, I understand 
+        that great process improvement is ultimately about empowering people to do their best work.
+      </p>
+      <p>
+        I am driven by a belief that organizations perform at their peak when systems, structures, and 
+        talent strategies are aligned with purpose — and I bring both analytical rigor and human empathy 
+        to every consulting engagement.
+      </p>
+      <div class="about-focus">
+        <p class="about-focus-title">Domain Focus Areas</p>
+        <div class="focus-tags">
+          <span class="focus-tag">Process Redesign</span>
+          <span class="focus-tag">Workflow Optimization</span>
+          <span class="focus-tag">Change Management</span>
+          <span class="focus-tag">Talent Analytics</span>
+          <span class="focus-tag">Org Design</span>
+          <span class="focus-tag">HR Strategy</span>
+        </div>
+      </div>
+    </div>
+    <div class="about-stats reveal">
+      <div class="stat-card">
+        <div class="stat-num">66%</div>
+        <div class="stat-label">Reduction in process turnaround time achieved at KDAH internship</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">18%</div>
+        <div class="stat-label">Improvement in consumer comprehension proven through controlled experiment</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">5+</div>
+        <div class="stat-label">Cross-functional consulting & strategy projects completed</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">35%</div>
+        <div class="stat-label">Engagement growth driven through data-led digital strategy at Kisan 365</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOMAIN EXPERTISE -->
+<section id="expertise">
+  <div class="section-header reveal">
+    <span class="section-num">02</span>
+    <h2 class="section-title">Domain <em>Expertise</em></h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="expertise-grid reveal">
+    <div class="expertise-card">
+      <div class="expertise-icon">⚙️</div>
+      <h3 class="expertise-title">Process Improvement</h3>
+      <p class="expertise-desc">Diagnosing inefficiencies through workflow mapping, root-cause analysis, and redesigning end-to-end processes to eliminate redundancy and reduce turnaround times — with proven results.</p>
+    </div>
+    <div class="expertise-card">
+      <div class="expertise-icon">🏛️</div>
+      <h3 class="expertise-title">HR Consulting</h3>
+      <p class="expertise-desc">Advising on talent acquisition strategies, payroll systems, HR generalist frameworks, and organizational design to align people structures with business growth objectives.</p>
+    </div>
+    <div class="expertise-card">
+      <div class="expertise-icon">📊</div>
+      <h3 class="expertise-title">Data-Driven Decision Making</h3>
+      <p class="expertise-desc">Applying inferential statistics, financial modeling, and behavioral analytics to turn qualitative observations into quantitative, actionable insights for leadership.</p>
+    </div>
+    <div class="expertise-card">
+      <div class="expertise-icon">🔄</div>
+      <h3 class="expertise-title">Change Management</h3>
+      <p class="expertise-desc">Facilitating organizational transitions by identifying resistance points, building stakeholder communication plans, and embedding sustainable change into company culture.</p>
+    </div>
+    <div class="expertise-card">
+      <div class="expertise-icon">💡</div>
+      <h3 class="expertise-title">Strategic Analysis</h3>
+      <p class="expertise-desc">Conducting market research, competitive benchmarking, and financial valuation to translate strategic intent into concrete, measurable business plans — from DCF models to GTM strategies.</p>
+    </div>
+    <div class="expertise-card">
+      <div class="expertise-icon">🤝</div>
+      <h3 class="expertise-title">Team Leadership</h3>
+      <p class="expertise-desc">Leading cross-functional teams in simulation environments and real-world settings, ensuring alignment, quality control, and performance delivery under pressure and ambiguity.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-header reveal">
+    <span class="section-num">03</span>
+    <h2 class="section-title">Selected <em>Projects</em></h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="projects-list reveal">
+
+    <a href="https://drive.google.com/open?id=1HFV9FhPTa_FhsiqZX27N9jKfnb0JUUy0" target="_blank" class="project-item">
+      <span class="project-num">01</span>
+      <div class="project-content">
+        <p class="project-meta">New Product Development · IIM Sirmaur</p>
+        <h3 class="project-title">RootSense — Smart Gardening Solution</h3>
+        <p class="project-desc">Spearheaded end-to-end NPD for a smart gardening solution targeting urban Indian households. Identified a $612M market opportunity, developed ATAR forecasting with 25% awareness and 15% trial rate projections, built a full business case including breakeven analysis, competitive pricing, and a multi-channel GTM strategy.</p>
+        <div class="project-tags">
+          <span class="project-tag">NPD</span>
+          <span class="project-tag">GTM Strategy</span>
+          <span class="project-tag">ATAR Forecasting</span>
+          <span class="project-tag">Business Case</span>
+        </div>
+      </div>
+      <span class="project-arrow">↗</span>
+    </a>
+
+    <a href="https://drive.google.com/open?id=1YkAnsOLTpzbaSasn1Bhkf9TNFEWwmsp-" target="_blank" class="project-item">
+      <span class="project-num">02</span>
+      <div class="project-content">
+        <p class="project-meta">Consumer Behavior Research · IIM Sirmaur</p>
+        <h3 class="project-title">Bite-Size Brilliance — Digital Content Experiment</h3>
+        <p class="project-desc">Designed and executed a randomized controlled experiment applying Cognitive Load Theory (CLT) and the Elaboration Likelihood Model (ELM). Proved that smart content chunking improves comprehension by 18% (p = 0.032, d = 0.567) and positively alters purchase intent. Delivered evidence-based recommendations for UX, e-commerce, and email marketing optimization.</p>
+        <div class="project-tags">
+          <span class="project-tag">Experimental Design</span>
+          <span class="project-tag">Inferential Statistics</span>
+          <span class="project-tag">Consumer Behavior</span>
+          <span class="project-tag">UX Research</span>
+        </div>
+      </div>
+      <span class="project-arrow">↗</span>
+    </a>
+
+    <a href="https://drive.google.com/open?id=1cKQrjsJ_gUASzcNzzsdxpNPqNW5Su79o" target="_blank" class="project-item">
+      <span class="project-num">03</span>
+      <div class="project-content">
+        <p class="project-meta">Marketing Strategy Simulation · IIM Sirmaur</p>
+        <h3 class="project-title">Advanced Marketing Strategy — Team France</h3>
+        <p class="project-desc">Led a cross-functional team of 5 (CEO, CFO, CMO, Sales & Branding) across a 10-period simulation managing 3 consumer brands. Made real-time decisions on pricing, distribution, advertising, R&D, and production. Corrected strategic missteps including overproduction and misaligned positioning, delivering retrospective performance insights.</p>
+        <div class="project-tags">
+          <span class="project-tag">Cross-functional Leadership</span>
+          <span class="project-tag">Brand Management</span>
+          <span class="project-tag">Strategic Decision-Making</span>
+        </div>
+      </div>
+      <span class="project-arrow">↗</span>
+    </a>
+
+    <a href="https://drive.google.com/open?id=1vZ5HmUKM0nAoRGl01z5Z2y7zB4fK-51X" target="_blank" class="project-item">
+      <span class="project-num">04</span>
+      <div class="project-content">
+        <p class="project-meta">Financial Analysis · IIM Sirmaur</p>
+        <h3 class="project-title">NIBE Ltd. — DCF Valuation & Financial Modeling</h3>
+        <p class="project-desc">Built a comprehensive DCF model with WACC of 8.41%, projecting revenue growth from 70%+ to a terminal rate of 10%. Performed sensitivity analysis, modeled UFCF from income statement, balance sheet, and cash flows, and conducted peer benchmarking to assess competitive positioning and strategic direction.</p>
+        <div class="project-tags">
+          <span class="project-tag">DCF Modeling</span>
+          <span class="project-tag">WACC</span>
+          <span class="project-tag">Sensitivity Analysis</span>
+          <span class="project-tag">Equity Research</span>
+        </div>
+      </div>
+      <span class="project-arrow">↗</span>
+    </a>
+
+    <a href="https://drive.google.com/open?id=1-phko66RIIzyH7qdN8lGFs3vyDFRxUdJ" target="_blank" class="project-item">
+      <span class="project-num">05</span>
+      <div class="project-content">
+        <p class="project-meta">Financial Analysis · IIM Sirmaur</p>
+        <h3 class="project-title">Sun Pharma Ltd. — Valuation & Strategic Analysis</h3>
+        <p class="project-desc">Conducted a full-cycle financial analysis and valuation, synthesizing data from all three financial statements to forecast performance through 2030. Modeled a temporary negative cash flow scenario reflecting aggressive high-risk growth strategy, assessed capital structure shifts, and linked regulatory factors to financial outlook.</p>
+        <div class="project-tags">
+          <span class="project-tag">Financial Forecasting</span>
+          <span class="project-tag">Capital Structure</span>
+          <span class="project-tag">Strategic Analysis</span>
+          <span class="project-tag">Pharma Sector</span>
+        </div>
+      </div>
+      <span class="project-arrow">↗</span>
+    </a>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-header reveal">
+    <span class="section-num">04</span>
+    <h2 class="section-title">Skills & <em>Tools</em></h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="skills-grid reveal">
+    <div class="skill-group">
+      <p class="skill-group-title">HR & Consulting</p>
+      <div class="skill-item"><span class="skill-dot"></span> Process Mapping & Redesign</div>
+      <div class="skill-item"><span class="skill-dot"></span> HR Generalist Functions</div>
+      <div class="skill-item"><span class="skill-dot"></span> Talent Acquisition</div>
+      <div class="skill-item"><span class="skill-dot"></span> Payroll Management</div>
+      <div class="skill-item"><span class="skill-dot"></span> Change Management</div>
+      <div class="skill-item"><span class="skill-dot"></span> Workflow Optimization</div>
+    </div>
+    <div class="skill-group">
+      <p class="skill-group-title">Analytics & Finance</p>
+      <div class="skill-item"><span class="skill-dot"></span> MS Excel (Advanced)</div>
+      <div class="skill-item"><span class="skill-dot"></span> Financial Modeling (DCF)</div>
+      <div class="skill-item"><span class="skill-dot"></span> Inferential Statistics</div>
+      <div class="skill-item"><span class="skill-dot"></span> Data Visualization (Python)</div>
+      <div class="skill-item"><span class="skill-dot"></span> SAP ERP</div>
+      <div class="skill-item"><span class="skill-dot"></span> MySQL / DBMS</div>
+    </div>
+    <div class="skill-group">
+      <p class="skill-group-title">Strategy & Marketing</p>
+      <div class="skill-item"><span class="skill-dot"></span> Market Research</div>
+      <div class="skill-item"><span class="skill-dot"></span> GTM Strategy</div>
+      <div class="skill-item"><span class="skill-dot"></span> Consumer Behavior Analysis</div>
+      <div class="skill-item"><span class="skill-dot"></span> Brand Management</div>
+      <div class="skill-item"><span class="skill-dot"></span> Google Ads</div>
+      <div class="skill-item"><span class="skill-dot"></span> Content Strategy</div>
+    </div>
+    <div class="skill-group">
+      <p class="skill-group-title">Soft Skills</p>
+      <div class="skill-item"><span class="skill-dot"></span> Cross-functional Leadership</div>
+      <div class="skill-item"><span class="skill-dot"></span> Stakeholder Communication</div>
+      <div class="skill-item"><span class="skill-dot"></span> Problem Solving</div>
+      <div class="skill-item"><span class="skill-dot"></span> Team Management</div>
+      <div class="skill-item"><span class="skill-dot"></span> Canva (Design)</div>
+      <div class="skill-item"><span class="skill-dot"></span> Presentation Design</div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-header reveal">
+    <span class="section-num">05</span>
+    <h2 class="section-title">Work <em>Experience</em></h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="timeline">
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <p class="timeline-period">Apr 2025 – Jun 2025</p>
+      <h3 class="timeline-role">Finance & Accounts Intern</h3>
+      <p class="timeline-org">Kokilaben Dhirubhai Ambani Hospital, Mumbai</p>
+      <ul class="timeline-bullets">
+        <li>Reconciled 350+ high-value invoices and 500+ insurance transactions in SAP ERP, maintaining 100% compliance with turnaround times and ledger accuracy</li>
+        <li>Executed daily bank reconciliations using SAP and HDFC, maintaining a sub-1% error rate</li>
+        <li>Designed and implemented a patient refund and reconciliation workflow, reducing turnaround time by 66% and rework by 20% compared to traditional processes</li>
+        <li>Coordinated cross-functional teams (RHGS, RHAT, billing, utilities) to streamline vendor payment processing</li>
+      </ul>
+    </div>
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <p class="timeline-period">Sep 2024 – Jul 2025</p>
+      <h3 class="timeline-role">Team Lead — Digital Marketing</h3>
+      <p class="timeline-org">Kisan 365</p>
+      <ul class="timeline-bullets">
+        <li>Led a 10+ member team of interns and associates, overseeing end-to-end execution of digital marketing campaigns</li>
+        <li>Developed and managed a data-driven content calendar, boosting engagement by 35% and followers by 80+ while maintaining 95% quality control</li>
+      </ul>
+    </div>
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <p class="timeline-period">Mar 2024 – Apr 2024</p>
+      <h3 class="timeline-role">Business Development Intern</h3>
+      <p class="timeline-org">Younity Community</p>
+      <ul class="timeline-bullets">
+        <li>Recognized as a top communicator by generating high-quality leads and driving sales conversions</li>
+        <li>Led strategic communication initiatives and research-based presentations for business development</li>
+      </ul>
+    </div>
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <p class="timeline-period">Sep 2022 – Feb 2023</p>
+      <h3 class="timeline-role">Customer Service Manager Intern</h3>
+      <p class="timeline-org">Ashok Leyland</p>
+      <ul class="timeline-bullets">
+        <li>Streamlined customer service processes, enhancing client satisfaction and operational efficiency</li>
+        <li>Resolved service issues under high-pressure conditions, demonstrating advanced problem-solving and communication skills</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="section-header reveal">
+    <span class="section-num">06</span>
+    <h2 class="section-title">Education & <em>Credentials</em></h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="edu-grid reveal">
+    <div class="edu-card">
+      <div class="edu-year">2026</div>
+      <h3 class="edu-degree">Master of Business Administration</h3>
+      <p class="edu-school">Indian Institute of Management, Sirmaur</p>
+      <p class="edu-note">Double Major: Marketing & Finance · ICC Core Representative</p>
+    </div>
+    <div class="edu-card">
+      <div class="edu-year">2024</div>
+      <h3 class="edu-degree">Bachelor of Computer Applications (BCA)</h3>
+      <p class="edu-school">Indira Gandhi National Open University</p>
+      <p class="edu-note">Diploma in Computer Applications</p>
+    </div>
+    <div class="edu-card">
+      <div class="edu-year">2022</div>
+      <h3 class="edu-degree">B.Sc. (Hons.)</h3>
+      <p class="edu-school">Patliputra University, Patna</p>
+      <p class="edu-note">Awarded Kanya Uthaan Yojna Scholarship for academic excellence</p>
+    </div>
+    <div class="edu-card">
+      <div class="edu-year">2019</div>
+      <h3 class="edu-degree">Class XII — CBSE</h3>
+      <p class="edu-school">Cambridge Public School, Nepura, Silao</p>
+      <p class="edu-note">Senior Secondary Education</p>
+    </div>
+  </div>
+
+  <div class="cert-grid reveal">
+    <div class="cert-card">
+      <h4 class="cert-title">HR Trainee Program</h4>
+      <p class="cert-issuer">HR Generalist · Payroll · Talent Acquisition</p>
+    </div>
+    <div class="cert-card">
+      <h4 class="cert-title">Investment Risk Management</h4>
+      <p class="cert-issuer">Coursera — Risk Assessment & Portfolio Management</p>
+    </div>
+    <div class="cert-card">
+      <h4 class="cert-title">Data Visualization with Python</h4>
+      <p class="cert-issuer">Great Learning Academy</p>
+    </div>
+  </div>
+</section>
+
+<!-- RESUME -->
+<section id="resume">
+  <div class="section-header reveal" style="justify-content:center; flex-direction:column; text-align:center; gap:0.8rem;">
+    <span class="section-num">07</span>
+    <h2 class="section-title">Download <em>Resume</em></h2>
+  </div>
+  <div class="resume-inner reveal">
+    <p>
+      A complete overview of my academic background, professional experience, skills, and achievements — 
+      crafted to reflect a focused trajectory in HR process improvement and organizational consulting.
+    </p>
+    <a href="mailto:akankshaharsh28@gmail.com?subject=Resume%20Request%20-%20Akanksha%20Harsh" class="btn-primary">Request Resume</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-header reveal">
+    <span class="section-num">08</span>
+    <h2 class="section-title">Get In <em>Touch</em></h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-info reveal">
+      <p>
+        I am open to consulting conversations, research collaborations, and opportunities in 
+        HR process improvement and organizational strategy. Whether you are a faculty member, 
+        a recruiter, or a professional — I would love to connect.
+      </p>
+      <div class="contact-details">
+        <div class="contact-row">
+          <span class="contact-label">Email</span>
+          <a href="mailto:akankshaharsh28@gmail.com" class="contact-value">akankshaharsh28@gmail.com</a>
+        </div>
+        <div class="contact-row">
+          <span class="contact-label">Phone</span>
+          <a href="tel:+917488211966" class="contact-value">+91 7488211966</a>
+        </div>
+        <div class="contact-row">
+          <span class="contact-label">Institute</span>
+          <span class="contact-value">IIM Sirmaur, Himachal Pradesh</span>
+        </div>
+        <div class="contact-row">
+          <span class="contact-label">LinkedIn</span>
+          <a href="linkedin.com/in/akankshaharsh" target="_blank" class="contact-value">linkedin.com/in/akankshaharsh</a>
+        </div>
+      </div>
+    </div>
+    <div class="contact-form reveal">
+      <div class="form-group">
+        <label>Your Name</label>
+        <input type="text" placeholder="Full Name">
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" placeholder="your@email.com">
+      </div>
+      <div class="form-group">
+        <label>Message</label>
+        <textarea placeholder="Tell me what you have in mind…"></textarea>
+      </div>
+      <button class="btn-primary" onclick="handleContactForm(this)">Send Message</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p class="footer-logo">Akanksha Harsh</p>
+  <p>MBA Candidate · IIM Sirmaur · Class of 2026</p>
+  <p>HR Process Improvement & Consulting</p>
+</footer>
+
+<script>
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => observer.observe(el));
+
+  // Contact form
+  function handleContactForm(btn) {
+    const inputs = btn.closest('.contact-form').querySelectorAll('input, textarea');
+    const name = inputs[0].value.trim();
+    const email = inputs[1].value.trim();
+    const message = inputs[2].value.trim();
+    if (!name || !email || !message) {
+      alert('Please fill in all fields.');
+      return;
+    }
+    const subject = encodeURIComponent('Portfolio Inquiry from ' + name);
+    const body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\nMessage:\n' + message);
+    window.location.href = 'mailto:akankshaharsh28@gmail.com?subject=' + subject + '&body=' + body;
+  }
+
+  // Active nav link highlight
+  window.addEventListener('scroll', () => {
+    const sections = document.querySelectorAll('section[id]');
+    const scrollPos = window.scrollY + 80;
+    sections.forEach(section => {
+      const top = section.offsetTop;
+      const bottom = top + section.offsetHeight;
+      const id = section.getAttribute('id');
+      const link = document.querySelector(`.nav-links a[href="#${id}"]`);
+      if (link) {
+        if (scrollPos >= top && scrollPos < bottom) {
+          link.style.color = 'var(--gold-light)';
+        } else {
+          link.style.color = '';
+        }
+      }
+    });
+  });
+</script>
+</body>
+</html>
